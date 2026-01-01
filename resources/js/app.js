@@ -1,4 +1,6 @@
 import './bootstrap';
+import './search';
+import './admin';
 
 import Alpine from 'alpinejs';
 
